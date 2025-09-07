@@ -1,0 +1,1 @@
+2025-09-07 10:01:12,723 - ERROR - API request error: 401 Client Error: not support auth type: Request parameter error. for url: https://api-testnet.bybit.com/v5/account/wallet-balance?accountType=UNIFIED
